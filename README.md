@@ -56,7 +56,7 @@ Após a execução, será criada automaticamente a pasta:
 resultados_analises/
 
 Estrutura gerada:
-
+```bash
 resultados_analises/
 │
 ├── analise_1/
@@ -65,7 +65,7 @@ resultados_analises/
 ├── analise_2/
 │   ├── ...
 │
-
+```
 
 ## 🔎 Interpretação dos resultados
 

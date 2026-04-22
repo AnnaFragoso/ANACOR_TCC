@@ -78,5 +78,3 @@ Leitura do gráfico ANACOR
 Pontos próximos → forte relação
 Pontos distantes → pouca relação
 Eixos → representam a variância explicada (inércia)
-
-```bash
